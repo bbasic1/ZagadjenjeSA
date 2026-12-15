@@ -2,3 +2,7 @@
 __pycache__/
 site/
 .claude/
+
+# Uputstva za AI asistenta, drže se van repoa
+CLAUDE.md
+.claude/
