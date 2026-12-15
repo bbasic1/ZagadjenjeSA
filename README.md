@@ -1,6 +1,6 @@
 # ZagadjenjeSA
 
-[![Tests](https://github.com/bbasic1/ZagadjenjeSA/actions/workflows/tests.yml/badge.svg)](https://github.com/bbasic1/ZagadjenjeSA/actions/workflows/tests.yml) [![Data collection](https://github.com/bbasic1/ZagadjenjeSA/actions/workflows/collect.yml/badge.svg)](https://github.com/bbasic1/ZagadjenjeSA/actions/workflows/collect.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Tests](https://github.com/bbasic1/ZagadjenjeSA/actions/workflows/tests.yml/badge.svg)](https://github.com/bbasic1/ZagadjenjeSA/actions/workflows/tests.yml) [![Data collection](https://github.com/bbasic1/ZagadjenjeSA/actions/workflows/collect.yml/badge.svg)](https://github.com/bbasic1/ZagadjenjeSA/actions/workflows/collect.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=sarajevo-air-quality)
 
 **English** · [Bosanski](README.bs.md)
 
